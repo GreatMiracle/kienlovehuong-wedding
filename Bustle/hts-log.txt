@@ -1,0 +1,11 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 21 Nov 2025 10:26:24 at https://hwd.happyweddingday.vn/giao-dien-bustle-vip +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://hwd.happyweddingday.vn/giao-dien-bustle-vip -O1 "C:\Users\admin\Downloads\online-wedding-invitations\Bustle" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+
+HTTrack Website Copier/3.49-2 mirror complete in 32 seconds : 134 links scanned, 133 files written (10280648 bytes overall) [9342068 bytes received at 291939 bytes/sec], 10281424 bytes transferred using HTTP compression in 134 files, ratio 89%, 22.5 requests per connection
+(No errors, 0 warnings, 0 messages)

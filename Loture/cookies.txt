@@ -1,0 +1,9 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+hwd.happyweddingday.vn	TRUE	/loture-vip	FALSE	1999999999	LADI_FORM_SUBMIT	0
+hwd.happyweddingday.vn	TRUE	/loture-vip	FALSE	1999999999	LADI_FORM_SUBMIT_PATH	0
+hwd.happyweddingday.vn	TRUE	/loture-vip	FALSE	1999999999	LADI_PAGE_VIEW	1
+hwd.happyweddingday.vn	TRUE	/loture-vip	FALSE	1999999999	LADI_PAGE_VIEW_PATH	1
+hwd.happyweddingday.vn	TRUE	/	FALSE	1999999999	LADI_DNS_CHECK	2025-11-21 03:46:24.43804827 +0000 UTC m=+1002345.823744584"
+hwd.happyweddingday.vn	TRUE	/	FALSE	1999999999	LADI_CLIENT_ID	fbb7850c-078b-4eaa-6b07-b6d52954e2e0
+

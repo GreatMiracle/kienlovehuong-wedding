@@ -1,0 +1,13 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+hwd.happyweddingday.vn	TRUE	/giao-dien-romany-vip	FALSE	1999999999	LADI_FORM_SUBMIT	0
+hwd.happyweddingday.vn	TRUE	/giao-dien-romany-vip	FALSE	1999999999	LADI_FORM_SUBMIT_PATH	0
+hwd.happyweddingday.vn	TRUE	/giao-dien-romany-vip	FALSE	1999999999	LADI_PAGE_VIEW	1
+hwd.happyweddingday.vn	TRUE	/giao-dien-romany-vip	FALSE	1999999999	LADI_PAGE_VIEW_PATH	1
+hwd.happyweddingday.vn	TRUE	/fullUrl	FALSE	1999999999	LADI_FORM_SUBMIT	0
+hwd.happyweddingday.vn	TRUE	/fullUrl	FALSE	1999999999	LADI_FORM_SUBMIT_PATH	0
+hwd.happyweddingday.vn	TRUE	/fullUrl	FALSE	1999999999	LADI_PAGE_VIEW	1
+hwd.happyweddingday.vn	TRUE	/fullUrl	FALSE	1999999999	LADI_PAGE_VIEW_PATH	1
+hwd.happyweddingday.vn	TRUE	/	FALSE	1999999999	LADI_CLIENT_ID	4f771e7f-3aac-4104-5702-4e39ead5bd68
+hwd.happyweddingday.vn	TRUE	/	FALSE	1999999999	LADI_DNS_CHECK	2025-11-21 03:30:42.912878438 +0000 UTC m=+1103896.082657785"
+

@@ -1,0 +1,9 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+hwd.happyweddingday.vn	TRUE	/giao-dien-brightly-vip	FALSE	1999999999	LADI_FORM_SUBMIT	0
+hwd.happyweddingday.vn	TRUE	/giao-dien-brightly-vip	FALSE	1999999999	LADI_FORM_SUBMIT_PATH	0
+hwd.happyweddingday.vn	TRUE	/giao-dien-brightly-vip	FALSE	1999999999	LADI_PAGE_VIEW	1
+hwd.happyweddingday.vn	TRUE	/giao-dien-brightly-vip	FALSE	1999999999	LADI_PAGE_VIEW_PATH	1
+hwd.happyweddingday.vn	TRUE	/	FALSE	1999999999	LADI_DNS_CHECK	2025-11-21 03:48:33.785017586 +0000 UTC m=+1002475.170713896"
+hwd.happyweddingday.vn	TRUE	/	FALSE	1999999999	LADI_CLIENT_ID	8c73b9b7-cf55-4eb5-48de-cceb14a1766b
+
